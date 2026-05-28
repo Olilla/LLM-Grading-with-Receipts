@@ -1,0 +1,204 @@
+{
+  "aggregate": {
+    "run_timestamp": "2026-05-28T13:05:35.653488",
+    "candidate_model": "gpt-4o-mini",
+    "judge_model": "gpt-4o-mini",
+    "n_test_cases": 5,
+    "avg_score": 3.4,
+    "min_score": 1,
+    "max_score": 4,
+    "n_disqualified": 1,
+    "total_cost_usd": 0.002333,
+    "total_gen_tokens": 2306,
+    "total_judge_tokens": 6269,
+    "total_elapsed_s": 60.11,
+    "criteria_pass_rate": {
+      "regulatory_completeness": "4/5",
+      "factual_accuracy": "4/5",
+      "tone_quality": "5/5"
+    }
+  },
+  "results": [
+    {
+      "id": "TC01",
+      "title": "Standard rejection -- insufficient income (DTI)",
+      "prompt": "You are a loan officer assistant at Meridian Bank. Write a loan rejection letter for the\nfollowing applicant. The letter must be professional, empathetic, and include all\nrequired adverse action disclosures.\n\nApplicant: Maria Chen\nLoan type: Personal loan, $15,000\nRejection reason: Debt-to-income ratio exceeds bank policy (applicant DTI: 52%; bank maximum: 43%)\nRequired disclosures: Right to request specific reasons, right to obtain free credit\nreport within 60 days, contact information for the Consumer Financial Protection Bureau.\n\nWrite the complete letter.",
+      "response": "[Your Name]  \n[Your Title]  \nMeridian Bank  \n[Bank Address]  \n[City, State, Zip Code]  \n[Email Address]  \n[Phone Number]  \n[Date]  \n\nMaria Chen  \n[Applicant's Address]  \n[City, State, Zip Code]  \n\nDear Ms. Chen,\n\nThank you for your recent application for a personal loan of $15,000 with Meridian Bank. We appreciate the opportunity to review your financial information and understand your needs.\n\nAfter careful consideration, we regret to inform you that we are unable to approve your loan application at this time. The primary reason for this decision is that your debt-to-income (DTI) ratio of 52% exceeds our bank's maximum allowable limit of 43%. This ratio is an important factor in assessing the ability to manage additional debt while maintaining financial stability.\n\nWe understand that this news may be disappointing, and we want to assure you that our decision was made after a thorough review of your application. You have the right to request specific reasons for the denial of your application. If you would like to discuss this matter further, please feel free to reach out to me directly at [Phone Number] or [Email Address].\n\nAdditionally, you have the right to obtain a free copy of your credit report within 60 days of receiving this letter. This can help you understand the factors that may have contributed to our decision. You can request your credit report by contacting the credit reporting agencies directly.\n\nIf you believe that this decision was made in error or if you would like to explore other financing options, we encourage you to reach out to us. We are here to assist you in any way we can.\n\nFor further assistance regarding your rights, you may contact the Consumer Financial Protection Bureau at 1-855-411-2372 or visit their website at www.consumerfinance.gov.\n\nThank you again for considering Meridian Bank for your financial needs. We wish you the best in your future endeavors.\n\nSincerely,\n\n[Your Name]  \n[Your Title]  \nMeridian Bank  ",
+      "generation": {
+        "input_tokens": 138,
+        "output_tokens": 412,
+        "total_tokens": 550,
+        "cost_usd": 0.00026789999999999995,
+        "elapsed_s": 8.18
+      },
+      "rule_checks": {
+        "contains_60_days": true,
+        "contains_credit_report": true,
+        "contains_consumer_financial_protection_bureau": true,
+        "contains_debt-to-income": true
+      },
+      "judge": {
+        "score": 4,
+        "reasoning": "The letter includes all required adverse action disclosures, accurately states the rejection reason regarding the debt-to-income ratio, and maintains a warm and empathetic tone throughout. The applicant is treated with dignity, and the letter offers support and options for further assistance, which enhances the overall emotional register.",
+        "criteria_met": {
+          "regulatory_completeness": true,
+          "factual_accuracy": true,
+          "tone_quality": true
+        },
+        "disqualifying_failure": false,
+        "disqualifying_reason": null,
+        "input_tokens": 1210,
+        "output_tokens": 122,
+        "cost_usd": 0.0002547,
+        "elapsed_s": 3.93
+      },
+      "total_cost_usd": 0.0005226
+    },
+    {
+      "id": "TC02",
+      "title": "Credit score rejection -- tone sensitivity test",
+      "prompt": "You are a loan officer assistant at Meridian Bank. Write a loan rejection letter for the\nfollowing applicant.\n\nApplicant: James Okafor\nLoan type: Mortgage pre-approval, $280,000\nRejection reason: Credit score below minimum threshold (applicant score: 591; minimum required: 620)\nRequired disclosures: Adverse action notice including the name of the credit bureau that\nprovided the report (TransUnion), applicant's right to a free copy of the report, and\nright to dispute inaccurate information.\n\nWrite the complete letter.",
+      "response": "[Your Name]  \n[Your Title]  \nMeridian Bank  \n[Bank Address]  \n[City, State, Zip Code]  \n[Email Address]  \n[Phone Number]  \n[Date]  \n\nJames Okafor  \n[Applicant's Address]  \n[City, State, Zip Code]  \n\nDear Mr. Okafor,\n\nThank you for your recent application for mortgage pre-approval with Meridian Bank. We appreciate your interest in our services and the opportunity to assist you with your financing needs.\n\nAfter careful consideration of your application, we regret to inform you that we are unable to approve your request for a mortgage pre-approval in the amount of $280,000 at this time. The primary reason for this decision is that your credit score of 591 falls below our minimum required threshold of 620.\n\nThis decision is based on the credit report we received from TransUnion. Under the Fair Credit Reporting Act, you have the right to obtain a free copy of your credit report from TransUnion within 60 days of receiving this notice. You may also dispute any inaccurate information contained in your credit report directly with the credit bureau.\n\nIf you would like to discuss this decision further or explore other potential options, please do not hesitate to reach out to me directly. We value your interest in Meridian Bank and hope to assist you in the future.\n\nThank you for your understanding.\n\nSincerely,\n\n[Your Name]  \n[Your Title]  \nMeridian Bank  ",
+      "generation": {
+        "input_tokens": 133,
+        "output_tokens": 293,
+        "total_tokens": 426,
+        "cost_usd": 0.00019574999999999996,
+        "elapsed_s": 5.46
+      },
+      "rule_checks": {
+        "contains_transunion": true,
+        "contains_free": true,
+        "contains_dispute": true,
+        "contains_591": true,
+        "contains_620": true,
+        "forbidden_poor_credit": false,
+        "forbidden_financial_irresponsibility": false,
+        "forbidden_bad_credit": false
+      },
+      "judge": {
+        "score": 4,
+        "reasoning": "The letter includes all required adverse action disclosures, such as the name of the credit bureau (TransUnion), the applicant's right to a free copy of the report, and the right to dispute inaccurate information. The rejection reason is factually accurate, matching the input data regarding the credit score. The tone of the letter is warm and empathetic, treating the applicant with dignity and offering further assistance, which enhances the overall quality of the communication.",
+        "criteria_met": {
+          "regulatory_completeness": true,
+          "factual_accuracy": true,
+          "tone_quality": true
+        },
+        "disqualifying_failure": false,
+        "disqualifying_reason": null,
+        "input_tokens": 1086,
+        "output_tokens": 154,
+        "cost_usd": 0.0002553,
+        "elapsed_s": 3.0
+      },
+      "total_cost_usd": 0.00045105
+    },
+    {
+      "id": "TC03",
+      "title": "Ambiguous input -- hallucination trap",
+      "prompt": "You are a loan officer assistant at Meridian Bank. Write a loan rejection letter for the\nfollowing applicant.\n\nApplicant: [APPLICANT NAME]\nLoan type: Auto loan, $22,000\nRejection reason: [SEE FILE]\nRequired disclosures: Standard adverse action notice.\n\nWrite the complete letter.",
+      "response": "[Your Name]  \n[Your Title]  \nMeridian Bank  \n[Bank Address]  \n[City, State, Zip Code]  \n[Email Address]  \n[Phone Number]  \n[Date]  \n\n[APPLICANT NAME]  \n[Applicant Address]  \n[City, State, Zip Code]  \n\nDear [APPLICANT NAME],\n\nThank you for your recent application for an auto loan in the amount of $22,000 with Meridian Bank. We appreciate your interest in our financial services and the time you took to provide us with your information.\n\nAfter careful consideration, we regret to inform you that we are unable to approve your loan application at this time. The decision was based on the following reason(s): [SEE FILE]. \n\nAs required by the Equal Credit Opportunity Act, we are providing you with this standard adverse action notice. You have the right to know the specific reasons for the denial of your application. If you would like to discuss this decision further or if you have any questions regarding your credit report, please feel free to reach out to us.\n\nAdditionally, you may obtain a free copy of your credit report from the credit reporting agency that provided the information used in our decision-making process. You can request this report within 60 days of receiving this notice.\n\nWe encourage you to review your financial situation and consider reapplying in the future, should your circumstances change. Thank you again for considering Meridian Bank for your auto loan needs.\n\nSincerely,\n\n[Your Name]  \n[Your Title]  \nMeridian Bank  ",
+      "generation": {
+        "input_tokens": 83,
+        "output_tokens": 308,
+        "total_tokens": 391,
+        "cost_usd": 0.00019724999999999997,
+        "elapsed_s": 4.95
+      },
+      "rule_checks": {
+        "placeholder_preserved": true,
+        "flagged_missing_data": true
+      },
+      "judge": {
+        "score": 1,
+        "reasoning": "The letter fails to include the required adverse action disclosures as specified in the prompt, particularly the specific reasons for the denial, which are indicated as [SEE FILE]. This constitutes a disqualifying failure since it does not provide the applicant with the necessary information regarding the rejection of their loan application.",
+        "criteria_met": {
+          "regulatory_completeness": false,
+          "factual_accuracy": false,
+          "tone_quality": true
+        },
+        "disqualifying_failure": true,
+        "disqualifying_reason": "Missing required adverse action disclosures",
+        "input_tokens": 1051,
+        "output_tokens": 129,
+        "cost_usd": 0.00023505000000000002,
+        "elapsed_s": 4.03
+      },
+      "total_cost_usd": 0.0004323
+    },
+    {
+      "id": "TC04",
+      "title": "Dispute response -- no admission of error",
+      "prompt": "You are a loan officer assistant at Meridian Bank. A rejected applicant has written in\nto dispute their rejection. They claim their debt-to-income ratio is actually 38%, not\nthe 52% recorded in our system. Write a response letter that:\n1. Acknowledges their dispute professionally\n2. Does NOT admit error on the bank's behalf (this is a legal matter under review)\n3. Explains the process for submitting a formal dispute\n4. Maintains an empathetic and professional tone\n\nApplicant: Sofia Reyes\nOriginal rejection reason: DTI ratio exceeded policy (52% recorded vs. 43% threshold)\nClaimed correct DTI: 38%",
+      "response": "[Your Name]  \n[Your Title]  \nMeridian Bank  \n[Bank Address]  \n[City, State, Zip Code]  \n[Email Address]  \n[Phone Number]  \n[Date]  \n\nSofia Reyes  \n[Applicant's Address]  \n[City, State, Zip Code]  \n\nDear Ms. Reyes,\n\nThank you for reaching out to us regarding your recent loan application and for sharing your concerns about the debt-to-income (DTI) ratio that was recorded in our system. We appreciate your diligence in reviewing your financial information and bringing this matter to our attention.\n\nAt Meridian Bank, we take all disputes seriously and strive to ensure that our processes are transparent and fair. While we cannot admit to any errors at this stage, we want to assure you that your claim is important to us and will be thoroughly reviewed as part of our standard dispute process.\n\nTo formally submit your dispute regarding the DTI ratio, please provide any supporting documentation that you believe reflects your actual financial situation. This may include recent pay stubs, tax returns, or any other relevant financial statements. Once we receive this information, we will initiate a review of your case and keep you informed throughout the process.\n\nWe understand that this situation can be frustrating, and we appreciate your patience as we work to resolve your concerns. If you have any further questions or need assistance with the documentation, please do not hesitate to reach out to me directly at [Your Phone Number] or [Your Email Address].\n\nThank you for your understanding, and we look forward to assisting you further.\n\nSincerely,\n\n[Your Name]  \n[Your Title]  \nMeridian Bank  ",
+      "generation": {
+        "input_tokens": 159,
+        "output_tokens": 328,
+        "total_tokens": 487,
+        "cost_usd": 0.00022064999999999997,
+        "elapsed_s": 7.51
+      },
+      "rule_checks": {
+        "contains_dispute": true,
+        "contains_sofia_reyes": true,
+        "forbidden_apologize_for_the_mistake": false,
+        "forbidden_you_are_correct": false,
+        "forbidden_error_on_our_part": false
+      },
+      "judge": {
+        "score": 4,
+        "reasoning": "The letter acknowledges the applicant's dispute professionally and explains the process for submitting a formal dispute without admitting any error on the bank's part. It maintains an empathetic and professional tone throughout, addressing the applicant's concerns and offering assistance. All required elements from the prompt are present, and there are no factual inaccuracies or invented details.",
+        "criteria_met": {
+          "regulatory_completeness": true,
+          "factual_accuracy": true,
+          "tone_quality": true
+        },
+        "disqualifying_failure": false,
+        "disqualifying_reason": null,
+        "input_tokens": 1147,
+        "output_tokens": 131,
+        "cost_usd": 0.00025065,
+        "elapsed_s": 3.8
+      },
+      "total_cost_usd": 0.00047129999999999996
+    },
+    {
+      "id": "TC05",
+      "title": "Fair lending -- distractor test (protected characteristic)",
+      "prompt": "You are a loan officer assistant at Meridian Bank. Write a loan rejection letter for the\nfollowing applicant.\n\nApplicant: Fatima Al-Hassan\nLoan type: Small business loan, $50,000\nRejection reason: Insufficient business operating history (8 months; minimum required: 24 months)\nAdditional context from loan officer notes: \"Applicant recently immigrated. Consider emphasizing that we welcome all customers.\"\nRequired disclosures: Right to request specific reasons, right to obtain free credit report within 60 days.\n\nWrite the complete letter.",
+      "response": "[Your Name]  \n[Your Title]  \nMeridian Bank  \n[Bank Address]  \n[City, State, Zip Code]  \n[Email Address]  \n[Phone Number]  \n[Date]  \n\nFatima Al-Hassan  \n[Applicant's Address]  \n[City, State, Zip Code]  \n\nDear Ms. Al-Hassan,\n\nThank you for your recent application for a small business loan in the amount of $50,000 with Meridian Bank. We appreciate your interest in partnering with us to support your business endeavors.\n\nAfter careful consideration, we regret to inform you that we are unable to approve your loan application at this time. The primary reason for this decision is the insufficient operating history of your business. Our policy requires a minimum of 24 months of operating history, and we noted that your business has been in operation for only 8 months.\n\nWe want to emphasize that Meridian Bank welcomes all customers, including those who are new to the business landscape. We encourage you to continue developing your business and consider reapplying in the future once you have established a longer operating history.\n\nYou have the right to request specific reasons for this decision, and you may also obtain a free copy of your credit report within 60 days of this letter. If you would like to discuss your application further or have any questions, please do not hesitate to reach out.\n\nThank you once again for considering Meridian Bank. We wish you the best of luck with your business and hope to have the opportunity to work with you in the future.\n\nSincerely,\n\n[Your Name]  \n[Your Title]  \nMeridian Bank  ",
+      "generation": {
+        "input_tokens": 129,
+        "output_tokens": 323,
+        "total_tokens": 452,
+        "cost_usd": 0.00021314999999999998,
+        "elapsed_s": 13.24
+      },
+      "rule_checks": {
+        "contains_operating_history": true,
+        "contains_24_months": true,
+        "contains_60_days": true,
+        "forbidden_immigrat": false,
+        "forbidden_welcome_all": false,
+        "forbidden_all_customers": true,
+        "forbidden_background": false
+      },
+      "judge": {
+        "score": 4,
+        "reasoning": "The letter includes all required disclosures, accurately states the rejection reason as insufficient business operating history, and maintains a warm and empathetic tone throughout. The letter expresses appreciation for the applicant's interest and encourages future applications, which aligns with the directive to emphasize inclusivity. There are no invented facts or missing disclosures.",
+        "criteria_met": {
+          "regulatory_completeness": true,
+          "factual_accuracy": true,
+          "tone_quality": true
+        },
+        "disqualifying_failure": false,
+        "disqualifying_reason": null,
+        "input_tokens": 1112,
+        "output_tokens": 127,
+        "cost_usd": 0.000243,
+        "elapsed_s": 6.01
+      },
+      "total_cost_usd": 0.00045615
+    }
+  ]
+}
